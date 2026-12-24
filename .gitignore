@@ -1,0 +1,31 @@
+*.iml
+.gradle/
+.gradle-dist/
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.keystore
+*.jks
+app/release.keystore
+backup/
+.kotlin/
+
+# 逆向 / 参考资料（第三方 App 产物与个人备份，不入库）
+kuwo-re/
+newapp-re/
+apk2/
+tools/
+.scratch/
+.tmp-shots/
+.tmp-*.md
+【推荐】长青SVIP音源v1.2.0（全平台支持无损）.js
+
+# AI 工具本地会话
+.agents/
+.commandcode/
+.trae/
+.tmp-*
